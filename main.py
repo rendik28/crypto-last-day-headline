@@ -1,7 +1,9 @@
 # Write a fixed newspaper headline to the required output file.
 from pathlib import Path
 
-HEADLINE = "Bitcoin Dies at $41,500; 'Have Fun Staying Poor' Man Asks Bank for a Job"
+SETUP = "Bitcoin Dies at $41,500; "
+PUNCH = "'Have Fun Staying Poor' Man Asks Bank for a Job"
+HEADLINE = SETUP + PUNCH
 
 
 def main():
